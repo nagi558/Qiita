@@ -6,8 +6,8 @@ tags:
   - MicrosoftFabric
   - 個人開発
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-11-29T20:28:19+09:00'
+id: a9dd7a6afb7fa5c2f7ce
 organization_url_name: null
 slide: false
 ignorePublish: false
